@@ -14,6 +14,6 @@ class Buddy < Formula
   end
 
   test do
-    system "#{bin}/buddy", "--version"
+    system "#{bin}/buddy", "version"
   end
 end
