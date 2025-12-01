@@ -1,8 +1,10 @@
 class Buddy < Formula
   desc "Friendly transport → agent → actions runner"
   homepage "https://github.com/joelklabo/buddy"
-  url "https://github.com/joelklabo/buddy/archive/refs/heads/main.tar.gz"
-  sha256 "b42642929eef08405f9e0fcd4daddeb9034bf91c6a49cd1d6c7f0ad2e2b91b7f"
+  url "https://github.com/joelklabo/buddy/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "599934a7bc7e048635119d01493b5c247e8cf1fbab1096c6a622b2c1a9223a43"
+  version "0.3.0"
+  head "https://github.com/joelklabo/buddy.git", branch: "main"
   license "MIT"
 
   depends_on "go" => :build
